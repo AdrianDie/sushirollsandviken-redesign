@@ -451,7 +451,7 @@ section[id]{scroll-margin-top:96px}
 .menu-list{display:grid;grid-template-columns:1fr 1fr;gap:28px 48px}
 .menu-item{border-bottom:1px dotted var(--line-strong);padding-bottom:16px}
 .menu-item-top{display:flex;align-items:baseline;gap:10px}
-.menu-item-top .name{font-family:var(--sans);font-weight:600;font-size:16.5px;flex:none}
+.menu-item-top .name{font-family:var(--sans);font-weight:600;font-size:16.5px;flex:0 1 auto}
 .menu-item-top .filler{flex:1;border-bottom:1px dotted var(--line-strong);transform:translateY(-4px)}
 .menu-item-top .price{font-family:var(--sans);font-weight:600;font-size:15.5px;flex:none;color:var(--ink)}
 .menu-item .desc{margin-top:6px;color:var(--ink-soft);font-size:14.5px}

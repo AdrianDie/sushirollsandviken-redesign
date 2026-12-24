@@ -143,7 +143,7 @@ const MENU_DATA = [
         "lines": [
           "Sushi rice, salad mix, cucumber, avocado, seaweed salad, edamame, salmon, tuna, hamachi, ponzu sauce, chili mayo and teriyaki sauce"
         ],
-        "allergens": "Allergens: fish, egg, soy, sesame"
+        "allergens": "Allergens: fish, egg, soy, sesame, gluten"
       }
     ]
   },
@@ -391,7 +391,7 @@ const MENU_DATA = [
         "lines": [
           "Cucumber, avocado, bell pepper, cream cheese, strawberry, wasabi mayo, teriyaki sauce"
         ],
-        "allergens": "Allergens: dairy, egg, soy, sesame"
+        "allergens": "Allergens: dairy, egg, soy, sesame, mustard"
       },
       {
         "name": "Tempura Special",
@@ -459,9 +459,9 @@ const MENU_DATA = [
       {
         "name": "Duck Maki",
         "price": "209,-",
-        "desc": "Deep fried duck, avocado, cream cheese, mango, wasabi mayo, teriyaki sauce",
+        "desc": "Fried duck breast, cucumber, cream cheese, strawberry, wasabi mayo and teriyaki sauce",
         "lines": [
-          "Deep fried duck, avocado, cream cheese, mango, wasabi mayo, teriyaki sauce"
+          "Fried duck breast, cucumber, cream cheese, strawberry, wasabi mayo and teriyaki sauce"
         ],
         "allergens": "Allergens: gluten, dairy, egg, soy, sesame, mustard"
       },
@@ -689,6 +689,285 @@ const MENU_DATA = [
         "desc": "",
         "lines": [],
         "allergens": "Allergens: soy, wheat"
+      }
+    ]
+  },
+  {
+    "category": "Bubbles & Champagne / glass and bottle",
+    "unit": " items",
+    "items": [
+      {
+        "name": "Gaston Revolte",
+        "price": "200,- / 1500,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Calle Fetch Sekt Riesling Brut",
+        "price": "135,- / 700,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Prosecco DOC Teresa Rizzi",
+        "price": "110,- / 599,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      }
+    ]
+  },
+  {
+    "category": "White Wine / glass and bottle",
+    "unit": " items",
+    "items": [
+      {
+        "name": "White House",
+        "price": "140,- / 700,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Chardonnay",
+        "price": "140,- / 700,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Sauvignon",
+        "price": "170,- / 850,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Riesling",
+        "price": "120,- / 599,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      }
+    ]
+  },
+  {
+    "category": "Rosé Wine / glass and bottle",
+    "unit": " items",
+    "items": [
+      {
+        "name": "Martín Códax Marieta",
+        "price": "120,- / 650,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      }
+    ]
+  },
+  {
+    "category": "Red Wine / glass and bottle",
+    "unit": " items",
+    "items": [
+      {
+        "name": "Pinot Noir",
+        "price": "130,- / 650,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      }
+    ]
+  },
+  {
+    "category": "Our Selection Wines / bottle",
+    "unit": " items",
+    "items": [
+      {
+        "name": "Chassagne-Montrachet Premier Cru",
+        "price": "1490,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Barbaresco Riserva 2019",
+        "price": "2500,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Barbaresco Salvano",
+        "price": "1230,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Barolo Bricco Salvano",
+        "price": "2049,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Amarone Benini",
+        "price": "1649,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      }
+    ]
+  },
+  {
+    "category": "Sake / glass and bottle",
+    "unit": " items",
+    "items": [
+      {
+        "name": "Yuzu Sake",
+        "price": "220,- / 750,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Peach Sake",
+        "price": "220,- / 750,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Daiginjo 45/39",
+        "price": "170,- / 850,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Junmai Taru Sake",
+        "price": "170,- / 850,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Born Junmai",
+        "price": "200,- / 900,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      }
+    ]
+  },
+  {
+    "category": "Beer & Cider",
+    "unit": " items",
+    "items": [
+      {
+        "name": "Asahi Super Dry (draft)",
+        "price": "135,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Kirin Ichiban (bottle)",
+        "price": "135,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "7fjell Pilsner (draft)",
+        "price": "125,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "7fjell Bergen Blanc (can)",
+        "price": "135,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "7fjell Småtøs (bottle)",
+        "price": "135,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "7fjell Ginger Beer (bottle)",
+        "price": "135,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Cider",
+        "price": "120,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      }
+    ]
+  },
+  {
+    "category": "Alcohol Free",
+    "unit": " items",
+    "items": [
+      {
+        "name": "Fanta",
+        "price": "50,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Sprite",
+        "price": "50,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Coca-Cola",
+        "price": "50,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Coca-Cola Zero",
+        "price": "50,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Apple juice",
+        "price": "80,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Ginger Ninja 0,0 Fjell",
+        "price": "115,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Beer 0.0",
+        "price": "115,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
       }
     ]
   }

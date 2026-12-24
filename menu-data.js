@@ -8,99 +8,99 @@ const MENU_DATA = [
       {
         "name": "Spicy Edamame",
         "price": "99,-",
-        "desc": "Seasoned edamame beans with Kimchi and limejuice",
+        "desc": "Krydrede edamamebønner med kimchi og limejuice",
         "lines": [
-          "Seasoned edamame beans with Kimchi and limejuice"
+          "Krydrede edamamebønner med kimchi og limejuice"
         ],
-        "allergens": "Allergens: Soya, gluten"
+        "allergens": "Allergener: Soya, hvete"
       },
       {
-        "name": "Edamame with salt",
+        "name": "Edamame with Salt",
         "price": "95,-",
-        "desc": "Edamame beans with seasalt",
+        "desc": "Edamamebønner med havsalt",
         "lines": [
-          "Edamame beans with seasalt"
+          "Edamamebønner med havsalt"
         ],
         "allergens": "Allergener: Soya"
       },
       {
         "name": "NEW Salmon Tataki",
         "price": "209,-",
-        "desc": "Lightly torched salmon, salad mix, yuzu ponzu, spicy kizami wasabi, smoked herring caviar and chives.",
+        "desc": "Lett flambert laks, salatmix, yuzu ponzu, sterk kizami wasabi, røkt sildekaviar og gressløk.",
         "lines": [
-          "Lightly torched salmon, salad mix, yuzu ponzu, spicy kizami wasabi, smoked herring caviar and chives."
+          "Lett flambert laks, salatmix, yuzu ponzu, sterk kizami wasabi, røkt sildekaviar og gressløk."
         ],
-        "allergens": "Allergener: Fish, soya, sennep"
+        "allergens": "Allergener: Fisk, soya, sennep"
       },
       {
         "name": "NEW Tuna Tataki",
         "price": "235,-",
-        "desc": "Sesame-crusted tuna, yuzu ponzu, sriracha, pickled Japanese takuan and chives.",
+        "desc": "Sesamstekt tunfisk, yuzu ponzu, sriracha, syltet japansk takuan og gressløk.",
         "lines": [
-          "Sesame-crusted tuna, yuzu ponzu, sriracha, pickled Japanese takuan and chives."
+          "Sesamstekt tunfisk, yuzu ponzu, sriracha, syltet japansk takuan og gressløk."
         ],
-        "allergens": "Allergener: Fish, soya, sesam"
+        "allergens": "Allergener: Fisk, soya, sesam"
       },
       {
         "name": "Seaweed Salad",
         "price": "79,-",
-        "desc": "Seaweed salad",
+        "desc": "Sjøgressalat",
         "lines": [
-          "Seaweed salad"
+          "Sjøgressalat"
         ],
         "allergens": "Allergener: Soya, sesam, hvete (gluten)"
       },
       {
         "name": "Tempura Starter",
         "price": "149,-",
-        "desc": "Fried scampi served with salad mix, cucumber, avokado, seaweed salad, yuzu mayo and teriyaki sauce",
+        "desc": "Fritert scampi servert med salatmix, agurk, avokado, sjøgressalat, yuzu-majones og teriyakisaus",
         "lines": [
-          "Fried scampi served with salad mix, cucumber, avokado, seaweed salad, yuzu mayo and teriyaki sauce"
+          "Fritert scampi servert med salatmix, agurk, avokado, sjøgressalat, yuzu-majones og teriyakisaus"
         ],
         "allergens": "Allergener: Gluten (hvete), skalldyr, egg, soya, sesam"
       },
       {
         "name": "Scallop Starter",
         "price": "159,-",
-        "desc": "Fried scallop served with salad mix, cucumber, avokado, seaweed salad, yuzu mayo, teriyaki sauce, trout roe and spring onion",
+        "desc": "Fritert kamskjell servert med salatmix, agurk, avokado, sjøgressalat, yuzu-majones, teriyakisaus, ørretrogn og gressløk",
         "lines": [
-          "Fried scallop served with salad mix, cucumber, avokado, seaweed salad, yuzu mayo, teriyaki sauce, trout roe and spring onion"
+          "Fritert kamskjell servert med salatmix, agurk, avokado, sjøgressalat, yuzu-majones, teriyakisaus, ørretrogn og gressløk"
         ],
         "allergens": "Allergener: Gluten (hvete), bløtdyr, egg, soya, sesam"
       },
       {
         "name": "Chicken Gyoza (3 stk)",
         "price": "125,-",
-        "desc": "Chicken dumplings with yuzu emulsion and crispy onion",
+        "desc": "Kyllingdumplings servert med yuzu-emulsjon og sprøstekt løk",
         "lines": [
-          "Chicken dumplings with yuzu emulsion and crispy onion"
+          "Kyllingdumplings servert med yuzu-emulsjon og sprøstekt løk"
         ],
         "allergens": "Allergener: Gluten (hvete), soya"
       },
       {
         "name": "Yakitori Sticks (3 stk)",
         "price": "129,-",
-        "desc": "Chicken skewer with salad mix, seaweed salad, teriyaki sauce, japanese pepper and sesame",
+        "desc": "Kyllingspyd med salatmix, sjøgressalat, teriyakisaus, japansk pepper og sesam",
         "lines": [
-          "Chicken skewer with salad mix, seaweed salad, teriyaki sauce, japanese pepper and sesame"
+          "Kyllingspyd med salatmix, sjøgressalat, teriyakisaus, japansk pepper og sesam"
         ],
         "allergens": "Allergener: Gluten (hvete), soya, sesam"
       },
       {
         "name": "Vegetarian Spring Rolls (2 stk)",
         "price": "99,-",
-        "desc": "Vegetarian spring rolls",
+        "desc": "Vegetariske vårruller",
         "lines": [
-          "Vegetarian spring rolls"
+          "Vegetariske vårruller"
         ],
         "allergens": "Allergener: Gluten (hvete), egg"
       },
       {
         "name": "Chicken Spring Rolls (2 stk)",
         "price": "119,-",
-        "desc": "Spring rolls with chicken",
+        "desc": "Vårruller med kylling",
         "lines": [
-          "Spring rolls with chicken"
+          "Vårruller med kylling"
         ],
         "allergens": "Allergener: Gluten (hvete), egg"
       }
@@ -110,147 +110,147 @@ const MENU_DATA = [
     "category": "Poke Bowl",
     "items": [
       {
-        "name": "Vegetar",
+        "name": "Vegetarian",
         "price": "235,-",
-        "desc": "Sushi rice, salad mix, seaweed salad, pickled daikon radish, edamame, strawberry, avocado, cucumber, wasabi mayo and teriyaki sauce",
+        "desc": "Sushiris, salatmix, sjøgressalat, syltet daikonreddik, edamame, jordbær, avokado, agurk, wasabi-majones og teriyakisaus",
         "lines": [
-          "Sushi rice, salad mix, seaweed salad, pickled daikon radish, edamame, strawberry, avocado, cucumber, wasabi mayo and teriyaki sauce"
+          "Sushiris, salatmix, sjøgressalat, syltet daikonreddik, edamame, jordbær, avokado, agurk, wasabi-majones og teriyakisaus"
         ],
-        "allergens": "Allergens: Gluten, egg, soya, sesam, sennep"
+        "allergens": "Allergener: Gluten (hvete), egg, soya, sesam, sennep"
       },
       {
         "name": "Salmon",
         "price": "255,-",
-        "desc": "Sushi rice, salad mix, cucumber, avokado, seaweed salad, edamame, ponzu sauce, chili mayo and teriyaki sauce",
+        "desc": "Sushiris, salatmix, agurk, avokado, sjøgressalat, edamame, ponzusaus, chilimajones og teriyakisaus",
         "lines": [
-          "Sushi rice, salad mix, cucumber, avokado, seaweed salad, edamame, ponzu sauce, chili mayo and teriyaki sauce"
+          "Sushiris, salatmix, agurk, avokado, sjøgressalat, edamame, ponzusaus, chilimajones og teriyakisaus"
         ],
-        "allergens": "Allergens: fish, egg, soya, sesam, gluten"
+        "allergens": "Allergener: Fisk, egg, soya, sesam, gluten (hvete)"
       },
       {
         "name": "Tempura",
         "price": "249,-",
-        "desc": "Sushi rice, salad mix, cucumber, avocado, seaweed salad, edamame, tempura scampi, chili mayo and teriyaki sauce",
+        "desc": "Sushiris, salatmix, agurk, avokado, sjøgressalat, edamame, tempura scampi, chilimajones og teriyakisaus",
         "lines": [
-          "Sushi rice, salad mix, cucumber, avocado, seaweed salad, edamame, tempura scampi, chili mayo and teriyaki sauce"
+          "Sushiris, salatmix, agurk, avokado, sjøgressalat, edamame, tempura scampi, chilimajones og teriyakisaus"
         ],
-        "allergens": "Allergens: Gluten, shellfish, egg, soya, sesam"
+        "allergens": "Allergener: Gluten (hvete), skalldyr, egg, soya, sesam"
       },
       {
         "name": "Mix",
         "price": "269,-",
-        "desc": "Sushi rice, salad mix, cucumber, avocado, seaweed salad, edamame, salmon, tuna, hamachi, ponzu sauce, chili mayo and teriyaki sauce",
+        "desc": "Sushiris, salatmix, agurk, avokado, sjøgressalat, edamame, laks, tunfisk og hamachi, ponzusaus, chilimajones og teriyakisaus",
         "lines": [
-          "Sushi rice, salad mix, cucumber, avocado, seaweed salad, edamame, salmon, tuna, hamachi, ponzu sauce, chili mayo and teriyaki sauce"
+          "Sushiris, salatmix, agurk, avokado, sjøgressalat, edamame, laks, tunfisk og hamachi, ponzusaus, chilimajones og teriyakisaus"
         ],
-        "allergens": "Allergens: fish, egg, soya, sesam"
+        "allergens": "Allergener: Fisk, egg, soya, sesam, gluten (hvete)"
       }
     ]
   },
   {
-    "category": "Signature Sashimi / 6 slices",
+    "category": "Signature Sashimi / 6 skiver",
     "items": [
       {
         "name": "Salmon",
         "price": "199,-",
-        "desc": "Salmon with jalapeño sauce and trout roe",
+        "desc": "Laks med jalapeñosaus og ørretrogn",
         "lines": [
-          "Salmon with jalapeño sauce and trout roe"
+          "Laks med jalapeñosaus og ørretrogn"
         ],
-        "allergens": "Allergens: fish"
+        "allergens": "Allergener: Fisk"
       },
       {
         "name": "Hamachi",
         "price": "239,-",
-        "desc": "Hamachi with ponzu, kizami wasabi, togarashi and chives",
+        "desc": "Hamachi med ponzu, kizami wasabi, togarashi og gressløk",
         "lines": [
-          "Hamachi with ponzu, kizami wasabi, togarashi and chives"
+          "Hamachi med ponzu, kizami wasabi, togarashi og gressløk"
         ],
-        "allergens": "Allergens: fish, sennep, soya"
+        "allergens": "Allergener: Fisk, soya, sennep"
       },
       {
         "name": "Tuna",
         "price": "219,-",
-        "desc": "Tuna with seaweed salad, truffle-ponzu, crispy onion and spring onion",
+        "desc": "Tunfisk med sjøgressalat, trøffel-ponzu, sprøstekt løk og vårløk",
         "lines": [
-          "Tuna with seaweed salad, truffle-ponzu, crispy onion and spring onion"
+          "Tunfisk med sjøgressalat, trøffel-ponzu, sprøstekt løk og vårløk"
         ],
-        "allergens": "Allergens: fish, soya, gluten, sesam"
+        "allergens": "Allergener: Fisk, soya, gluten (hvete), sesam"
       },
       {
         "name": "Scallop",
         "price": "229,-",
-        "desc": "Scallop with seaweed salad, yuzu-ponzu, furikake, chives and smoked herring caviar",
+        "desc": "Kamskjell med sjøgressalat, yuzu-ponzu, furikake, gressløk og røkt silderogn",
         "lines": [
-          "Scallop with seaweed salad, yuzu-ponzu, furikake, chives and smoked herring caviar"
+          "Kamskjell med sjøgressalat, yuzu-ponzu, furikake, gressløk og røkt silderogn"
         ],
-        "allergens": "Allergens: molluscs, soya, gluten, sesam"
+        "allergens": "Allergener: Bløtdyr, soya, gluten (hvete), sesam"
       }
     ]
   },
   {
-    "category": "Nigiri / 2 Pieces",
+    "category": "Nigiri / 2 stk",
     "items": [
       {
-        "name": "Salmon",
+        "name": "Laks",
         "price": "79,-",
         "desc": "",
         "lines": [],
-        "allergens": "Allergens: fish, soya, gluten"
+        "allergens": "Allergener: Fisk, soya, gluten"
       },
       {
-        "name": "Tuna",
+        "name": "Tunfisk",
         "price": "89,-",
         "desc": "",
         "lines": [],
-        "allergens": "Allergens: fish, soya, gluten"
+        "allergens": "Allergener: Fisk, soya, gluten"
       },
       {
         "name": "Hamachi",
         "price": "95,-",
         "desc": "",
         "lines": [],
-        "allergens": "Allergens: fish, soya, gluten"
+        "allergens": "Allergener: Fisk, soya, gluten"
       },
       {
         "name": "Ebi",
         "price": "79,-",
         "desc": "",
         "lines": [],
-        "allergens": "Allergens: shellfish, soya, gluten"
+        "allergens": "Allergener: Skalldyr, soya, gluten"
       },
       {
-        "name": "Scallop",
+        "name": "Kamskjell",
         "price": "89,-",
         "desc": "",
         "lines": [],
-        "allergens": "Allergens: molluscs, soya, gluten"
+        "allergens": "Allergener: Bløtdyr, soya, gluten"
       }
     ]
   },
   {
-    "category": "Flambéed Nigiri / 2 pieces",
+    "category": "Flambert Nigiri / 2 stk",
     "items": [
       {
-        "name": "Salmon",
+        "name": "Laks",
         "price": "85,-",
         "desc": "",
         "lines": [],
-        "allergens": "Allergens: fish, soya"
+        "allergens": "Allergener: Fisk, soya"
       },
       {
-        "name": "Scallop",
+        "name": "Kamskjell",
         "price": "95,-",
         "desc": "",
         "lines": [],
-        "allergens": "Allergens: molluscs, egg, soya"
+        "allergens": "Allergener: Bløtdyr, soya, egg"
       },
       {
         "name": "Hamachi",
         "price": "115,-",
         "desc": "",
         "lines": [],
-        "allergens": "Allergens: fish, soya"
+        "allergens": "Allergener: Fisk, soya"
       }
     ]
   },
@@ -382,97 +382,97 @@ const MENU_DATA = [
     ]
   },
   {
-    "category": "Special Rolls (8 Pieces)",
+    "category": "Special Rolls (8 biter)",
     "items": [
       {
-        "name": "Vegetar Special",
+        "name": "Vegetarian Special",
         "price": "185,-",
-        "desc": "Cucumber, avocado, bell pepper, cream cheese, strawberry, wasabi mayo, teriyaki sauce",
+        "desc": "Agurk, avokado, paprika, kremost og jordbær, wasabi-majones og teriyakisaus",
         "lines": [
-          "Cucumber, avocado, bell pepper, cream cheese, strawberry, wasabi mayo, teriyaki sauce"
+          "Agurk, avokado, paprika, kremost og jordbær, wasabi-majones og teriyakisaus"
         ],
-        "allergens": "Allergens: dairy, egg, soya, sesam"
+        "allergens": "Allergener: Melk, egg, soya, sesam, sennep"
       },
       {
         "name": "Tempura Special",
         "price": "219,-",
-        "desc": "Tempura scampi, avocado, torched salmon on top, yuzu mayo and teriyaki sauce",
+        "desc": "Tempura scampi, avokado og toppet med flambert laks, yuzu-majones og teriyakisaus",
         "lines": [
-          "Tempura scampi, avocado, torched salmon on top, yuzu mayo and teriyaki sauce"
+          "Tempura scampi, avokado og toppet med flambert laks, yuzu-majones og teriyakisaus"
         ],
-        "allergens": "Allergens: shellfish, fish, gluten, egg, soya, sesam"
+        "allergens": "Allergener: Skalldyr, fisk, gluten, egg, soya, sesam"
       },
       {
         "name": "Tempura Strawberry",
         "price": "209,-",
-        "desc": "Tempura scampi, avocado, strawberry, cream cheese, wasabi mayo, teriyaki sauce",
+        "desc": "Tempura scampi, avokado, kremost og jordbær, wasabi-majones og teriyakisaus",
         "lines": [
-          "Tempura scampi, avocado, strawberry, cream cheese, wasabi mayo, teriyaki sauce"
+          "Tempura scampi, avokado, kremost og jordbær, wasabi-majones og teriyakisaus"
         ],
-        "allergens": "Allergens: shellfish, gluten, dairy, egg, soya, sesam, sennep"
+        "allergens": "Allergener: Skalldyr, gluten, melk, egg, soya, sesam, sennep"
       },
       {
         "name": "Salmon Strawberry",
         "price": "209,-",
-        "desc": "Salmon, avocado, cream cheese, strawberry, wasabi mayo, teriyaki sauce",
+        "desc": "Laks, avokado, kremost og jordbær, wasabi-majones og teriyakisaus",
         "lines": [
-          "Salmon, avocado, cream cheese, strawberry, wasabi mayo, teriyaki sauce"
+          "Laks, avokado, kremost og jordbær, wasabi-majones og teriyakisaus"
         ],
-        "allergens": "Allergens: fish, dairy, egg, soya, sesam, sennep"
+        "allergens": "Allergener: Fisk, melk, egg, soya, sesam, sennep"
       },
       {
         "name": "Crunchy Roll",
         "price": "215,-",
-        "desc": "Fried scallop and torched salmon, yuzu mayo and teriyaki sauce",
+        "desc": "Fritert kamskjell og flambert laks, yuzu-majones og teriyakisaus",
         "lines": [
-          "Fried scallop and torched salmon, yuzu mayo and teriyaki sauce"
+          "Fritert kamskjell og flambert laks, yuzu-majones og teriyakisaus"
         ],
-        "allergens": "Allergens: molluscs, gluten, egg, soya, sesam, fish"
+        "allergens": "Allergener: Bløtdyr, gluten, egg, soya, sesam, fisk"
       },
       {
         "name": "Crunchy Tuna",
         "price": "195,-",
-        "desc": "Tuna, pickled radish (daikon), sriracha and masago arare",
+        "desc": "Tunfisk, syltet reddik (daikon), sriracha og masago arare",
         "lines": [
-          "Tuna, pickled radish (daikon), sriracha and masago arare"
+          "Tunfisk, syltet reddik (daikon), sriracha og masago arare"
         ],
-        "allergens": "Allergies: fish, sesam"
+        "allergens": "Allergener: Fisk, sesam"
       },
       {
         "name": "Special Tuna",
         "price": "219,-",
-        "desc": "Tempura scampi, seaweed salad, tuna, wasabi mayo and sriracha",
+        "desc": "Tempura scampi, sjøgressalat, tunfisk, wasabi-majones og sriracha",
         "lines": [
-          "Tempura scampi, seaweed salad, tuna, wasabi mayo and sriracha"
+          "Tempura scampi, sjøgressalat, tunfisk, wasabi-majones og sriracha"
         ],
-        "allergens": "Allergens: shellfish, fish, gluten, egg, sesam, sennep"
+        "allergens": "Allergener: Skalldyr, fisk, gluten (hvete), egg, sesam, sennep"
       },
       {
         "name": "Philadelphia Roll",
         "price": "195,-",
-        "desc": "Salmon, spring onion and cream cheese",
+        "desc": "Laks, vårløk og kremost",
         "lines": [
-          "Salmon, spring onion and cream cheese"
+          "Laks, vårløk og kremost"
         ],
-        "allergens": "Allergens: fish, dairy, sesam"
+        "allergens": "Allergener: Fisk, melk, sesam"
       },
       {
         "name": "Duck Maki",
         "price": "209,-",
-        "desc": "Deep fried duck, avocado, cream cheese, mango, wasabi mayo, teriyaki saus",
+        "desc": "Frityrstekt andebryst, agurk, kremost, jordbær, wasabi-majones og teriyakisaus",
         "lines": [
-          "Deep fried duck, avocado, cream cheese, mango, wasabi mayo, teriyaki saus"
+          "Frityrstekt andebryst, agurk, kremost, jordbær, wasabi-majones og teriyakisaus"
         ],
-        "allergens": "Allergens: Gluten, dairy, egg, soya, sesam, sennep"
+        "allergens": "Allergener: Gluten (hvete), melk, egg, soya, sesam, sennep"
       },
       {
         "name": "Dragon Maki",
         "price": "209,-",
-        "desc": "Tempura scampi, cream cheese, cucumber and avocado, topped with teriyaki sauce.",
+        "desc": "Tempura scampi, kremost, agurk og avokado, toppet med teriyakisaus.",
         "lines": [
-          "Tempura scampi, cream cheese, cucumber and avocado, topped with teriyaki sauce."
+          "Tempura scampi, kremost, agurk og avokado, toppet med teriyakisaus."
         ],
-        "allergens": "Allergens: shellfish, wheat, dairy, egg, soya, sesam"
+        "allergens": "Allergener: Skalldyr, gluten (hvete), melk, egg, soya, sesam"
       }
     ]
   },
@@ -689,6 +689,285 @@ const MENU_DATA = [
         "desc": "",
         "lines": [],
         "allergens": "Allergies: Soya, hvete"
+      }
+    ]
+  },
+  {
+    "category": "Bubbles & Champagne / glass og flaske",
+    "unit": " valg",
+    "items": [
+      {
+        "name": "Gaston Revolte",
+        "price": "200,- / 1500,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Calle Fetch Sekt Riesling Brut",
+        "price": "135,- / 700,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Prosecco DOC Teresa Rizzi",
+        "price": "110,- / 599,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      }
+    ]
+  },
+  {
+    "category": "White Wine / glass og flaske",
+    "unit": " valg",
+    "items": [
+      {
+        "name": "White House",
+        "price": "140,- / 700,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Chardonnay",
+        "price": "140,- / 700,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Sauvignon",
+        "price": "170,- / 850,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Riesling",
+        "price": "120,- / 599,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      }
+    ]
+  },
+  {
+    "category": "Rosé Wine / glass og flaske",
+    "unit": " valg",
+    "items": [
+      {
+        "name": "Martín Códax Marieta",
+        "price": "120,- / 650,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      }
+    ]
+  },
+  {
+    "category": "Red Wine / glass og flaske",
+    "unit": " valg",
+    "items": [
+      {
+        "name": "Pinot Noir",
+        "price": "130,- / 650,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      }
+    ]
+  },
+  {
+    "category": "Our Selection Wines / flaske",
+    "unit": " valg",
+    "items": [
+      {
+        "name": "Chassagne-Montrachet Premier Cru",
+        "price": "1490,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Barbaresco Riserva 2019",
+        "price": "2500,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Barbaresco Salvano",
+        "price": "1230,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Barolo Bricco Salvano",
+        "price": "2049,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Amarone Benini",
+        "price": "1649,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      }
+    ]
+  },
+  {
+    "category": "Sake / glass og flaske",
+    "unit": " valg",
+    "items": [
+      {
+        "name": "Yuzu Sake",
+        "price": "220,- / 750,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Peach Sake",
+        "price": "220,- / 750,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Daiginjo 45/39",
+        "price": "170,- / 850,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Junmai Taru Sake",
+        "price": "170,- / 850,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Born Junmai",
+        "price": "200,- / 900,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      }
+    ]
+  },
+  {
+    "category": "Beer & Cider",
+    "unit": " valg",
+    "items": [
+      {
+        "name": "Asahi Super Dry (fat)",
+        "price": "135,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Kirin Ichiban (flaske)",
+        "price": "135,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "7fjell Pilsner (fat)",
+        "price": "125,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "7fjell Bergen Blanc (boks)",
+        "price": "135,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "7fjell Småtøs (flaske)",
+        "price": "135,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "7fjell Ginger Beer (flaske)",
+        "price": "135,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Sider",
+        "price": "120,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      }
+    ]
+  },
+  {
+    "category": "Alcohol Free",
+    "unit": " valg",
+    "items": [
+      {
+        "name": "Fanta",
+        "price": "50,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Sprite",
+        "price": "50,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Coca-Cola",
+        "price": "50,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Coca-Cola Zero",
+        "price": "50,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Eplejuice",
+        "price": "80,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Ginger Ninja 0,0 Fjell",
+        "price": "115,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Øl 0.0",
+        "price": "115,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
       }
     ]
   }
