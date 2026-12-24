@@ -572,22 +572,6 @@ const MENU_DATA = [
     "category": "Dessert",
     "items": [
       {
-        "name": "Sakura Bliss Roll",
-        "price": "159,-",
-        "desc": "Dessert roll with soy paper, sweet cream cheese, banana, kiwi, strawberries, chocolate sauce and crispy masago arare.",
-        "lines": [
-          "Dessert roll with soy paper, sweet cream cheese, banana, kiwi, strawberries, chocolate sauce and crispy masago arare."
-        ],
-        "allergens": "Allergens: Soya, dairy"
-      },
-      {
-        "name": "Dagens is",
-        "price": "105,-",
-        "desc": "",
-        "lines": [],
-        "allergens": ""
-      },
-      {
         "name": "Yuzu Ice Cream and Fruit",
         "price": "105,-",
         "desc": "",
