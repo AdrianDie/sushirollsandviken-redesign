@@ -255,129 +255,129 @@ const MENU_DATA = [
     ]
   },
   {
-    "category": "Futo Rolls (6 pieces)",
+    "category": "Futo Maki (6 biter)",
     "items": [
       {
         "name": "Softshell Maki",
         "price": "185,-",
-        "desc": "deep fried soft shell crab, cucumber, avocado, tobiko and chili mayo",
+        "desc": "Fritert softshell krabbe, agurk, avokado, tobiko og chilimajones",
         "lines": [
-          "deep fried soft shell crab, cucumber, avocado, tobiko and chili mayo"
+          "Fritert softshell krabbe, agurk, avokado, tobiko og chilimajones"
         ],
-        "allergens": "Allergens: shellfish, soya, sesam, gluten"
+        "allergens": "Allergener: Skalldyr, gluten (hvete), soya, sesam"
       },
       {
         "name": "Hot Roll",
         "price": "185,-",
-        "desc": "Salmon with cucumber, spring onion, sriracha, spicy mayo and chives",
+        "desc": "Laks med agurk, vårløk, sriracha, spicy mayo og gressløk",
         "lines": [
-          "Salmon with cucumber, spring onion, sriracha, spicy mayo and chives"
+          "Laks med agurk, vårløk, sriracha, spicy mayo og gressløk"
         ],
-        "allergens": "Allergens: fish, gluten, egg, soya, sesam"
+        "allergens": "Allergener: Fisk, gluten (hvete), egg, soya, sesam"
       },
       {
         "name": "Vulcano Salmon",
         "price": "219,-",
-        "desc": "Salmon tartar with seaweed salad, spicy mayo, togarashi, trout roe and chives",
+        "desc": "Laksetartar med sjøgressalat, spicy mayo, togarashi, ørretrogn og gressløk",
         "lines": [
-          "Salmon tartar with seaweed salad, spicy mayo, togarashi, trout roe and chives"
+          "Laksetartar med sjøgressalat, spicy mayo, togarashi, ørretrogn og gressløk"
         ],
-        "allergens": "Allergens: gluten, fish, egg, sesam, soya"
+        "allergens": "Allergener: Fisk, gluten (hvete), egg, soya, sesam"
       },
       {
         "name": "Vulcano Shrimp",
         "price": "219,-",
-        "desc": "Shrimp tartar with tobiko, spicy mayo, togarashi, teriyaki sauce and chives",
+        "desc": "Scampitartar med tobiko, spicy mayo, togarashi, teriyakisaus og gressløk",
         "lines": [
-          "Shrimp tartar with tobiko, spicy mayo, togarashi, teriyaki sauce and chives"
+          "Scampitartar med tobiko, spicy mayo, togarashi, teriyakisaus og gressløk"
         ],
-        "allergens": "Allergens: gluten, shellfish, egg, sesam, soya, fish"
+        "allergens": "Allergener: Fisk, skalldyr, gluten (hvete), egg, soya, sesam"
       }
     ]
   },
   {
-    "category": "Classic Rolls (8 pieces)",
+    "category": "Classic Rolls (8 biter)",
     "items": [
       {
         "name": "Vegan",
         "price": "129,-",
-        "desc": "avocado, cucumber, bell pepper and yuzu emulsion",
+        "desc": "Avokado, agurk, paprika og yuzu-emulsjon",
         "lines": [
-          "avocado, cucumber, bell pepper and yuzu emulsion"
+          "Avokado, agurk, paprika og yuzu-emulsjon"
         ],
-        "allergens": "Allergens: sesam"
+        "allergens": "Allergener: Sesam"
       },
       {
         "name": "Tempura Roll",
         "price": "179,-",
-        "desc": "Tempura scampi with avocado",
+        "desc": "Tempura scampi og avokado",
         "lines": [
-          "Tempura scampi with avocado"
+          "Tempura scampi og avokado"
         ],
-        "allergens": "Allergens: Gluten, shellfish, egg, sesam"
+        "allergens": "Allergener: Gluten (hvete), skalldyr, egg, sesam"
       },
       {
         "name": "Spicy Hamachi",
         "price": "195,-",
-        "desc": "Hamachi, spring onion, sriracha and cherry tomatoes",
+        "desc": "Hamachi, vårløk, sriracha og cherrytomater",
         "lines": [
-          "Hamachi, spring onion, sriracha and cherry tomatoes"
+          "Hamachi, vårløk, sriracha og cherrytomater"
         ],
-        "allergens": "Allergens: fish"
+        "allergens": "Allergener: Fisk"
       },
       {
         "name": "Spicy Tuna",
         "price": "195,-",
-        "desc": "Tuna, spring onion, chili mayo",
+        "desc": "Tunfisk, vårløk og chilimajones",
         "lines": [
-          "Tuna, spring onion, chili mayo"
+          "Tunfisk, vårløk og chilimajones"
         ],
-        "allergens": "Allergens: fish, egg, sesam"
+        "allergens": "Allergener: Fisk, egg, sesam"
       },
       {
         "name": "Spicy Salmon",
         "price": "185,-",
-        "desc": "Salmon, spring onion, chili mayo",
+        "desc": "Laks, vårløk og chilimajones",
         "lines": [
-          "Salmon, spring onion, chili mayo"
+          "Laks, vårløk og chilimajones"
         ],
-        "allergens": "Allergens: fish, egg, sesam"
+        "allergens": "Allergener: Fisk, egg, sesam"
       },
       {
         "name": "Spicy Scallop",
         "price": "195,-",
-        "desc": "Scallop, chili mayo, spring onion",
+        "desc": "Kamskjell, vårløk og chilimajones",
         "lines": [
-          "Scallop, chili mayo, spring onion"
+          "Kamskjell, vårløk og chilimajones"
         ],
-        "allergens": "Allergens: molluscs, egg, sesam"
+        "allergens": "Allergener: Bløtdyr, egg, sesam"
       },
       {
         "name": "California Roll",
         "price": "175,-",
-        "desc": "Ebi scampi, cucumber, avocado, wasabi mayo, tobiko",
+        "desc": "Ebi scampi, agurk, avokado, wasabi-majones og tobiko",
         "lines": [
-          "Ebi scampi, cucumber, avocado, wasabi mayo, tobiko"
+          "Ebi scampi, agurk, avokado, wasabi-majones og tobiko"
         ],
-        "allergens": "Allergens: shellfish, egg, sesam, soya, sennep, gluten"
+        "allergens": "Allergener: Skalldyr, egg, sesam, sennep, soya, gluten (hvete)"
       },
       {
         "name": "Rainbow Roll",
         "price": "199,-",
-        "desc": "Ebi scampi, cucumber, avocado, , topped with salmon, tuna and hamachi, wasabi mayo and chives",
+        "desc": "Ebi scampi, agurk og avokado, toppet med laks, tunfisk og hamachi, wasabi-majones og gressløk",
         "lines": [
-          "Ebi scampi, cucumber, avocado, , topped with salmon, tuna and hamachi, wasabi mayo and chives"
+          "Ebi scampi, agurk og avokado, toppet med laks, tunfisk og hamachi, wasabi-majones og gressløk"
         ],
-        "allergens": "Allergens: shellfish, fish, egg, sesam"
+        "allergens": "Allergener: Skalldyr, fisk, egg, sesam, sennep"
       },
       {
         "name": "Fried Salmon",
         "price": "169,-",
-        "desc": "Fried salmon, spring onion, spicy mayo and teriyaki sauce",
+        "desc": "Fritert laks, vårløk, chilimajones og teriyakisaus",
         "lines": [
-          "Fried salmon, spring onion, spicy mayo and teriyaki sauce"
+          "Fritert laks, vårløk, chilimajones og teriyakisaus"
         ],
-        "allergens": "Allergens: fish, soya, sesam, gluten, egg"
+        "allergens": "Allergener: Fisk, gluten (hvete), egg, soya, sesam"
       }
     ]
   },
@@ -480,89 +480,89 @@ const MENU_DATA = [
     "category": "Set menu",
     "items": [
       {
-        "name": "Salmon delux",
+        "name": "Salmon Deluxe",
         "price": "429,-",
-        "desc": "4 SLICES SASHIMI SALMON 4 PIECES NIGIRI SALMON (2 torched, 2 normal) 1 PIECES SALMON MAKI",
+        "desc": "4 sashimi laks, 4 nigiri laks (2 flamberte, 2 normal), 1 maki laks",
         "lines": [
-          "4 SLICES SASHIMI SALMON",
-          "4 PIECES NIGIRI SALMON (2 torched, 2 normal)",
-          "1 PIECES SALMON MAKI"
+          "4 sashimi laks",
+          "4 nigiri laks (2 flamberte, 2 normal)",
+          "1 maki laks"
         ],
         "allergens": ""
       },
       {
-        "name": "Sushi roll mix",
+        "name": "Sushi Roll Mix",
         "price": "549,-",
-        "desc": "6 SLICES SASHIMI (CHEF’S CHOICE) 4 PIECES NIGIRI (CHEF’S CHOICE) 1 PIECES MAKI (CHEF’S CHOICE)",
+        "desc": "6 sashimi (kokkens valg), 4 nigiri (kokkens valg), 1 maki (kokkens valg)",
         "lines": [
-          "6 SLICES SASHIMI (CHEF’S CHOICE)",
-          "4 PIECES NIGIRI (CHEF’S CHOICE)",
-          "1 PIECES MAKI (CHEF’S CHOICE)"
+          "6 sashimi (kokkens valg)",
+          "4 nigiri (kokkens valg)",
+          "1 maki (kokkens valg)"
         ],
         "allergens": ""
       },
       {
-        "name": "Maki Set 32 pieces",
+        "name": "Maki Set 32 biter",
         "price": "759,-",
-        "desc": "SPICY TUNA SPICY SALMON TEMPURA SPECIAL TEMPURA STRAWBERRY",
+        "desc": "Spicy tuna, Fried salmon, Tempura special, Tempura strawberry",
         "lines": [
-          "SPICY TUNA",
-          "SPICY SALMON",
-          "TEMPURA SPECIAL",
-          "TEMPURA STRAWBERRY"
+          "Spicy tuna",
+          "Fried salmon",
+          "Tempura special",
+          "Tempura strawberry"
         ],
         "allergens": ""
       },
       {
-        "name": "Maki Set 46 pieces",
+        "name": "Maki Set 46 biter",
         "price": "1099,-",
-        "desc": "HOT ROLL SPICY TUNA SPICY SALMON TEMPURA SPECIAL TEMPURA STRAWBERRY FRIED SALMON",
+        "desc": "Hot roll, Spicy salmon, Spicy tuna, Fried salmon, Tempura special, Tempura strawberry",
         "lines": [
-          "HOT ROLL",
-          "SPICY TUNA",
-          "SPICY SALMON",
-          "TEMPURA SPECIAL",
-          "TEMPURA STRAWBERRY",
-          "FRIED SALMON"
+          "Hot roll",
+          "Spicy salmon",
+          "Spicy tuna",
+          "Fried salmon",
+          "Tempura special",
+          "Tempura strawberry"
         ],
         "allergens": ""
       },
       {
-        "name": "Maki Set 54 pieces",
+        "name": "Maki Set 54 biter",
         "price": "1299,-",
-        "desc": "HOT ROLL SPICY SALMON SPICY TUNA FRIED SALMON CRUNCHY ROLL TEMPURA SPECIAL TEMPURA STRAWBERRY",
+        "desc": "Hot roll, Spicy salmon, Spicy tuna, Fried salmon, Crunchy roll, Tempura special, Tempura strawberry",
         "lines": [
-          "HOT ROLL",
-          "SPICY SALMON",
-          "SPICY TUNA",
-          "FRIED SALMON",
-          "CRUNCHY ROLL",
-          "TEMPURA SPECIAL",
-          "TEMPURA STRAWBERRY"
+          "Hot roll",
+          "Spicy salmon",
+          "Spicy tuna",
+          "Fried salmon",
+          "Crunchy roll",
+          "Tempura special",
+          "Tempura strawberry"
         ],
         "allergens": ""
       },
       {
-        "name": "Special set for 2 personer",
+        "name": "Special Set for 2",
         "price": "1225,-",
-        "desc": "APPETIZER: TEMPURA SALAD 6 SLICES SASHIMI (CHEF’S CHOICE) 6 PIECES NIGIRI (CHEF’S CHOICE) 24 PIECES MAKI (CHEF’S CHOICE)",
+        "desc": "Tempurasalat, 6 sashimi, 6 nigiri, 24 biter maki (kokkens valg)",
         "lines": [
-          "APPETIZER: TEMPURA SALAD",
-          "6 SLICES SASHIMI (CHEF’S CHOICE)",
-          "6 PIECES NIGIRI (CHEF’S CHOICE)",
-          "24 PIECES MAKI (CHEF’S CHOICE)"
+          "Tempurasalat",
+          "6 sashimi",
+          "6 nigiri",
+          "24 biter maki (kokkens valg)"
         ],
         "allergens": ""
       },
       {
-        "name": "Special set for 3 personer",
+        "name": "Special Set for 3",
         "price": "1449,-",
-        "desc": "APPETIZER: TEMPURA SALAD 9 SLICES SASHIMI (CHEF’S CHOICE) 6 PIECES NIGIRI (CHEF’S CHOICE) 30 PIECES MAKI (CHEF’S CHOICE)",
+        "desc": "Tempurasalat, 9 sashimi, 6 nigiri, 30 biter maki (kokkens valg)",
         "lines": [
-          "APPETIZER: TEMPURA SALAD",
-          "9 SLICES SASHIMI (CHEF’S CHOICE)",
-          "6 PIECES NIGIRI (CHEF’S CHOICE)",
-          "30 PIECES MAKI (CHEF’S CHOICE)"
+          "Tempurasalat",
+          "9 sashimi",
+          "6 nigiri",
+          "30 biter maki (kokkens valg)"
         ],
         "allergens": ""
       }
@@ -582,6 +582,13 @@ const MENU_DATA = [
       },
       {
         "name": "Dagens is",
+        "price": "105,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Yuzu Ice Cream and Fruit",
         "price": "105,-",
         "desc": "",
         "lines": [],
@@ -681,7 +688,7 @@ const MENU_DATA = [
         "price": "30,-",
         "desc": "",
         "lines": [],
-        "allergens": "Allergies: Soya"
+        "allergens": "Allergies: Soya, hvete"
       }
     ]
   }

@@ -368,7 +368,7 @@ const MENU_DATA = [
         "lines": [
           "Ebi scampi, cucumber, avocado, topped with salmon, tuna and hamachi, wasabi mayo and chives"
         ],
-        "allergens": "Allergens: shellfish, fish, egg, sesame"
+        "allergens": "Allergens: shellfish, fish, egg, sesame, mustard"
       },
       {
         "name": "Fried Salmon",
@@ -504,10 +504,10 @@ const MENU_DATA = [
       {
         "name": "Maki Set 32 pieces",
         "price": "759,-",
-        "desc": "Spicy tuna, Spicy salmon, Tempura special, Tempura strawberry",
+        "desc": "Spicy tuna, Fried salmon, Tempura special, Tempura strawberry",
         "lines": [
           "Spicy tuna",
-          "Spicy salmon",
+          "Fried salmon",
           "Tempura special",
           "Tempura strawberry"
         ],
@@ -582,6 +582,13 @@ const MENU_DATA = [
       },
       {
         "name": "Ice cream of the day",
+        "price": "105,-",
+        "desc": "",
+        "lines": [],
+        "allergens": ""
+      },
+      {
+        "name": "Yuzu Ice Cream and Fruit",
         "price": "105,-",
         "desc": "",
         "lines": [],
@@ -681,7 +688,7 @@ const MENU_DATA = [
         "price": "30,-",
         "desc": "",
         "lines": [],
-        "allergens": "Allergens: soy"
+        "allergens": "Allergens: soy, wheat"
       }
     ]
   }
