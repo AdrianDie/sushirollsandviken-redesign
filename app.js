@@ -219,4 +219,20 @@
       window.addEventListener('scroll', updateStuck, { passive: true });
     }
   }
+
+  // Google Ads: takeaway og bord hos Kakure. Måles på lenken, ikke knappeteksten.
+  var adsClicks = [
+    ['order.gastroplanner.no', 'AW-17305551721/SnemCOS3rNYdEOmG97tA'],
+    ['booking.gastroplanner.no/kakure', 'AW-17305551721/qp6wCJyXlpIcEOmG97tA']
+  ];
+  // Norske bordknapper måles i Tag Manager. De engelske har annen tekst og måles her.
+  if (document.documentElement.lang === 'en') adsClicks.push(['booking.gastroplanner.no/sushi', 'AW-17305551721/zuMoCPqcgJMcEOmG97tA']);
+  window.dataLayer = window.dataLayer || [];
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href]');
+    if (!a) return;
+    adsClicks.forEach(function (c) {
+      if (a.href.indexOf(c[0]) > -1) (function () { window.dataLayer.push(arguments); })('event', 'conversion', { send_to: c[1] });
+    });
+  });
 })();
